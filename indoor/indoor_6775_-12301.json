@@ -1,1 +1,1 @@
-{"elements":[]}
+{"landside":true,"generator":"waypoint-site scripts/build_indoor_plans.py","elements":[{"type":"way","id":180332956,"tags":{"access":"yes","amenity":"parking","name":"JFK Cell Phone Waiting Lot West","parking":"surface"},"geometry":[{"lat":40.65612,"lon":-73.809837},{"lat":40.655919,"lon":-73.809732},{"lat":40.655878,"lon":-73.809706},{"lat":40.655859,"lon":-73.809739},{"lat":40.655371,"lon":-73.809431},{"lat":40.655476,"lon":-73.807944},{"lat":40.656283,"lon":-73.808089},{"lat":40.65612,"lon":-73.809837}]}],"osm_base":"2026-11-29T20:13:20Z"}
