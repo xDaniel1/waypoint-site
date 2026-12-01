@@ -1,1 +1,1 @@
-{"elements":[]}
+{"landside":true,"generator":"waypoint-site scripts/build_indoor_plans.py","elements":[{"type":"node","id":10593406199,"tags":{"amenity":"car_rental","name":"Budget Truck Rental"},"lat":41.951636,"lon":-87.886472},{"type":"node","id":10593406201,"tags":{"amenity":"car_rental","name":"Budget"},"lat":41.951911,"lon":-87.886477},{"type":"node","id":10593406202,"tags":{"amenity":"car_rental","name":"Avis"},"lat":41.952075,"lon":-87.886515}],"osm_base":"2026-11-30T23:55:17Z"}
