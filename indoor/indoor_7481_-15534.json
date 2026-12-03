@@ -1,0 +1,1 @@
+{"landside":true,"generator":"waypoint-site scripts/build_indoor_plans.py","elements":[{"type":"node","id":1819190084,"tags":{"name":"Fort Snelling","operator":"Metro Transit","public_transport":"station","railway":"station","station":"light_rail"},"lat":44.893164,"lon":-93.198107}],"osm_base":"2026-12-03T09:37:58Z"}

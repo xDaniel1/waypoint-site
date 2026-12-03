@@ -1,1 +1,1 @@
-{"elements":[],"osm_base":"2026-11-23T20:19:51Z"}
+{"landside":true,"generator":"waypoint-site scripts/build_indoor_plans.py","elements":[{"type":"way","id":524038704,"tags":{"building":"yes","name":"Main Tram Stop","public_transport":"station"},"geometry":[{"lat":28.033358,"lon":-82.42057},{"lat":28.033357,"lon":-82.420483},{"lat":28.033192,"lon":-82.420484},{"lat":28.033192,"lon":-82.420571},{"lat":28.033358,"lon":-82.42057}]}],"osm_base":"2026-12-03T12:46:05Z"}

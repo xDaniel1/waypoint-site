@@ -1,1 +1,1 @@
-{"elements":[],"osm_base":"2026-11-23T20:32:02Z"}
+{"landside":true,"generator":"waypoint-site scripts/build_indoor_plans.py","elements":[{"type":"way","id":41535338,"tags":{"amenity":"parking","name":"Bus and camper parking for Busch Gardens","operator":"SeaWorld Parks and Entertainment"},"geometry":[{"lat":28.044893,"lon":-82.415807},{"lat":28.043741,"lon":-82.414528},{"lat":28.043734,"lon":-82.413928},{"lat":28.044,"lon":-82.413922},{"lat":28.044002,"lon":-82.414229},{"lat":28.044901,"lon":-82.415241},{"lat":28.044893,"lon":-82.415807}]}],"osm_base":"2026-12-03T12:50:06Z"}

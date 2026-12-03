@@ -1,1 +1,1 @@
-{"elements":[],"osm_base":"2026-11-23T20:39:05Z"}
+{"landside":true,"generator":"waypoint-site scripts/build_indoor_plans.py","elements":[{"type":"node","id":3268333091,"tags":{"amenity":"bus_station","bus":"yes","highway":"bus_stop","name":"West Irlo Bronson Memorial Highway and Holiday Trail","operator":"Lynx","public_transport":"station","ref":"897"},"lat":28.3326,"lon":-81.517175},{"type":"node","id":3268335226,"tags":{"amenity":"car_rental","name":"Alamo"},"lat":28.33389,"lon":-81.512907}],"osm_base":"2026-12-03T12:53:13Z"}

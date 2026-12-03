@@ -1,1 +1,1 @@
-{"elements":[],"osm_base":"2026-11-23T20:21:56Z"}
+{"landside":true,"generator":"waypoint-site scripts/build_indoor_plans.py","elements":[{"type":"way","id":1202607301,"tags":{"access":"customers","amenity":"parking","name":"Lot D","ref":"D"},"geometry":[{"lat":28.033888,"lon":-82.413918},{"lat":28.033874,"lon":-82.412312},{"lat":28.033081,"lon":-82.412284},{"lat":28.033085,"lon":-82.41267},{"lat":28.032918,"lon":-82.412674},{"lat":28.032912,"lon":-82.413936},{"lat":28.033888,"lon":-82.413918}]}],"osm_base":"2026-12-03T12:47:06Z"}
