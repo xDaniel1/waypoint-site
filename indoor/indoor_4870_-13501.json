@@ -1,1 +1,1 @@
-{"elements":[],"osm_base":"2026-11-24T22:11:40Z"}
+{"landside":true,"generator":"waypoint-site scripts/build_indoor_plans.py","elements":[{"type":"way","id":333300762,"tags":{"amenity":"parking","name":"Boardwalk Parking"},"geometry":[{"lat":29.227197,"lon":-81.007763},{"lat":29.228398,"lon":-81.008356},{"lat":29.228269,"lon":-81.008702},{"lat":29.22788,"lon":-81.008537},{"lat":29.227052,"lon":-81.008156},{"lat":29.227197,"lon":-81.007763}]}],"osm_base":"2026-12-04T18:09:51Z"}

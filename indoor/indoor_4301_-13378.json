@@ -1,1 +1,1 @@
-{"elements":[],"osm_base":"2026-11-22T17:22:21Z"}
+{"landside":true,"generator":"waypoint-site scripts/build_indoor_plans.py","elements":[{"type":"way","id":108454297,"tags":{"access":"yes","amenity":"parking","name":"Miami International Airport Cell Phone Lot","operator":"MIA","parking":"surface"},"geometry":[{"lat":25.803902,"lon":-80.264923},{"lat":25.803916,"lon":-80.264738},{"lat":25.803949,"lon":-80.264676},{"lat":25.804832,"lon":-80.264719},{"lat":25.804827,"lon":-80.264952},{"lat":25.803902,"lon":-80.264923}]}],"osm_base":"2026-12-04T18:51:25Z"}

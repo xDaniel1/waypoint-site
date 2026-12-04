@@ -1,1 +1,1 @@
-{"elements":[],"osm_base":"2026-11-24T19:51:53Z"}
+{"landside":true,"generator":"waypoint-site scripts/build_indoor_plans.py","elements":[{"type":"node","id":4900907021,"tags":{"amenity":"car_rental","name":"Alamo"},"lat":21.335615,"lon":-157.908026}],"osm_base":"2026-12-04T17:07:54Z"}
